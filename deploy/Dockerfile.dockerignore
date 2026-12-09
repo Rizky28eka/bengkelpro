@@ -1,0 +1,11 @@
+**/node_modules
+**/vendor
+**/.env
+**/.env.*
+!**/.env.example
+**/storage/logs/**
+**/storage/app/backups
+**/storage/framework/views/**
+**/public/build
+mobile
+.git

@@ -1,0 +1,9 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+parameters:
+    # memory via CLI
+    level: 6
+    paths:
+        - app
+        - routes
+        - database

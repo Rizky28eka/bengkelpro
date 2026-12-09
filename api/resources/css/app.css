@@ -1,0 +1,112 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+    --color-ink: #1b1512; /* latar gelap identitas BengkelPro */
+    --color-paper: #efece5;
+    --color-steel: #565d66;
+}
+
+@layer base {
+    *,
+    ::before,
+    ::after {
+        border-color: #e2e0dc;
+    }
+    body {
+        @apply bg-paper text-ink antialiased;
+    }
+    h1,
+    h2,
+    h3 {
+        font-stretch: 112%;
+        letter-spacing: -0.015em;
+    }
+    input:not([type='checkbox'], [type='radio']),
+    select,
+    textarea {
+        min-height: 2.5rem;
+        background: #fff;
+        border-color: #d6d3d1;
+    }
+    button:not(:disabled),
+    summary,
+    select,
+    [role='button'] {
+        cursor: pointer;
+    }
+    :focus-visible {
+        outline: 3px solid #c2410c;
+        outline-offset: 2px;
+    }
+    main h1 {
+        font-size: 1.75rem;
+        font-weight: 800;
+        line-height: 1.1;
+    }
+    main h2 {
+        font-weight: 800;
+    }
+    /* tabel operasional: baris lega dan mudah dipindai */
+    table th {
+        @apply text-steel font-semibold;
+        border-bottom: 2px solid #1b1512;
+    }
+    table td {
+        padding-block: 0.75rem;
+    }
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *,
+    ::before,
+    ::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+@utility display {
+    font-stretch: 125%;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 0.98;
+}
+
+/* pelat nomor Indonesia: hitam dengan huruf putih */
+@utility plate {
+    display: inline-block;
+    border: 2px solid #fff;
+    outline: 2px solid #111;
+    border-radius: 0.3rem;
+    background: #111;
+    color: #fff;
+    padding: 0.1rem 0.6rem;
+    font-weight: 700;
+    font-stretch: 100%;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+}
