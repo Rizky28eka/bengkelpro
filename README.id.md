@@ -17,6 +17,8 @@
 
 > Bolo Digital · **Demo** publik di [bengkelpro.hellobolo.id](https://bengkelpro.hellobolo.id) dengan data fiktif yang direset tiap hari.
 
+![Halaman depan BengkelPro di laptop](docs/images/mockup.jpg)
+
 ## Daftar isi
 
 - [Fitur](#fitur)

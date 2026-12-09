@@ -17,6 +17,8 @@
 
 > Bolo Digital · Public **demo** at [bengkelpro.hellobolo.id](https://bengkelpro.hellobolo.id) with fictional data that resets every day.
 
+![BengkelPro landing page on a laptop](docs/images/mockup.jpg)
+
 ## Table of contents
 
 - [Features](#features)
