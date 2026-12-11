@@ -8,6 +8,9 @@ on:
 jobs:
   api:
     runs-on: ubuntu-latest
+    env:
+      # OpenApiContractTest membandingkan judul dokumen dengan APP_NAME (di lokal dari .env).
+      APP_NAME: BengkelPro
     defaults:
       run:
         working-directory: api
