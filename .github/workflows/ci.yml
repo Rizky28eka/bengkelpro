@@ -22,6 +22,11 @@ jobs:
       - name: Pint (gaya kode)
         run: vendor/bin/pint --test
       - name: PHPStan (larastan)
+        # Larastan mem-boot aplikasi; EnvValidator menolak start tanpa APP_KEY dan DB_*.
+        env:
+          APP_KEY: base64:dGVzdGluZy1rZXktdGVzdGluZy1rZXktdGVzdDEyMzQ=
+          DB_CONNECTION: sqlite
+          DB_DATABASE: ":memory:"
         run: vendor/bin/phpstan analyse --memory-limit=1G --no-progress
       # Tes memakai SQLite memori (lihat phpunit.xml), jadi tidak butuh layanan MySQL.
       # Satu tes dikecualikan: ia membaca docs/peran.md yang tidak ada di repo ini
